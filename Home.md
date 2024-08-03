@@ -1,5 +1,12 @@
 Welcome to the Whoamifuck wiki!
 
+## 贡献
+
+[WHOK编号](https://github.com/enomothem/Whoamifuck/wiki/WHOK%E7%BC%96%E5%8F%B7%E5%88%97%E8%A1%A8) 
+
+
+## 功能
+
 *  系统版本信息
 *  历史命令信息
 *  开启服务信息
@@ -23,7 +30,7 @@ Welcome to the Whoamifuck wiki!
 *  软链后门检查
 *  环境变量后门
 *  常见格式报告
-*  高可扩展命令
+*  高可扩展命令 - [配置指南](https://github.com/enomothem/Whoamifuck/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%91%BD%E4%BB%A4%E9%85%8D%E7%BD%AE%E6%8C%87%E5%8D%97)
 *  远程风险专项
 *  查找webshell
-*  信使邮件通知
+*  信使邮件通知 - [配置指南](https://github.com/enomothem/Whoamifuck/wiki/%E4%BF%A1%E4%BD%BF%E9%82%AE%E4%BB%B6%E9%80%9A%E7%9F%A5%E5%8A%9F%E8%83%BD%E9%85%8D%E7%BD%AE%E6%8C%87%E5%8D%97)
