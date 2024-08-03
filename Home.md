@@ -29,7 +29,7 @@ Welcome to the Whoamifuck wiki!
 *  定时运行任务
 *  软链后门检查
 *  环境变量后门
-*  常见格式报告
+*  常见格式报告 - TEXT、HTML
 *  高可扩展命令 - [配置指南](https://github.com/enomothem/Whoamifuck/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%91%BD%E4%BB%A4%E9%85%8D%E7%BD%AE%E6%8C%87%E5%8D%97)
 *  远程风险专项
 *  查找webshell
