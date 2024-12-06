@@ -72,5 +72,46 @@ SERVER="邮件服务器，比如smtp.126.com、smtp.qq.com，看你是用的哪�
 - 将target中编译好的二进制文件放到司稽同级目录下。
 - 给权限 `chmod +x courier`
 
-### 使用
+## 自定义配置指南
 直接配置计划任务即可，配置项都配置好后，需要将功能打开，将`EMAIL`参数的值改为`true`
+
+### 新特性🎉：创建属于自己的命令脚本
+该想法由永恒之锋战队rvy提出，目的是让工具成为一个载体，让用户自己去定义一些根据自身经验总结出的命令配置到工具中。人人都可以将工具进行扩展命令，就行扩展武器库的POC一样，深度定制化，可扩展的一个工具才是好工具。
+> [!WARNING]
+> 扩展于全局只适用于默认路径下的配置文件。
+
+> [!NOTE]
+> 欢迎大家把自己的命令分享在ISSUE中，让大家讨论一下自己觉得最好用的命令。 [命令交流区](https://github.com/enomothem/Whoamifuck/issues/19)
+#### 配置文件结构
+配置文件共两个变量，一个控制开启或关闭同步到工具全局中，另一个则是自定义命令的数组。
+```
+EXT="false"
+commands=(
+	"COMMAND1;命令描述"
+	"COMMAND2;命令描述"
+)
+```
+- `EXT`参数作为控制控制的开关，决定自定义扩展的命令是否被加入Whoamifuck中，目前仅适配于Normal输出中。参数为false、true。
+- `commands`参数是一个字符串数组，可以添加属于你自己的命令，并对命令进行描述。命令和描述中级使用`;`作为分隔符，命令请不要带有`;`
+- `-z`参数作为测试自定义的命令是否正常。
+
+#### 方法一：手动创建
+目前配置文件生成方法有两种，一种是手动创建一个，然后添加参数指定路径，如`vim my_commands.conf`
+```
+./whoamifuck.sh -z my_commands.conf
+```
+![image](https://github.com/user-attachments/assets/8185ed22-bcac-4ca9-a628-aff0f789ec30)
+
+#### 方法二：自动生成
+还有一种方法，如果**第一次**使用`-z`功能，则会自动生成一个配置文件放置在默认路径下
+```
+./whoamifuck.sh -z
+```
+![image](https://github.com/user-attachments/assets/a63b5864-db07-44f6-a8cf-0ab127325030)
+
+但在默认配置中配置为`true`时，则会被同步到Normal打印中
+![image](https://github.com/user-attachments/assets/5c0cd4ee-672c-4f2f-9e80-ca9dc578e2da)
+
+### 优化：格式化帮助命令，进行分类，更加直观
+使用格式化，并对命令作了进一步的解释，将默认路径显示在描述中。
+![image](https://github.com/user-attachments/assets/6e85d484-0364-41c9-a8fa-05ff444d6d6e)
