@@ -111,7 +111,3 @@ commands=(
 
 但在默认配置中配置为`true`时，则会被同步到Normal打印中
 ![image](https://github.com/user-attachments/assets/5c0cd4ee-672c-4f2f-9e80-ca9dc578e2da)
-
-### 优化：格式化帮助命令，进行分类，更加直观
-使用格式化，并对命令作了进一步的解释，将默认路径显示在描述中。
-![image](https://github.com/user-attachments/assets/6e85d484-0364-41c9-a8fa-05ff444d6d6e)
